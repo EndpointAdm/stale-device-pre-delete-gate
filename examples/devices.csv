@@ -1,0 +1,5 @@
+device_name,serial,owner,last_check_in,legal_hold,recovery_key_escrowed
+LAPTOP-001,ABC123,alice@example.com,2026-12-20,no,yes
+LAPTOP-OLD,XYZ789,,2025-01-15,no,unknown
+LAPTOP-HOLD,DEF456,bob@example.com,2025-06-01,yes,yes
+LAPTOP-001,ABC123,alice@example.com,2026-12-21,no,yes
